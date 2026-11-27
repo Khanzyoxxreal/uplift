@@ -1,0 +1,53 @@
+/* Narrow / portrait: one column, spacecraft above the question, altitude as a compact strip */
+@media (max-width: 960px), (max-aspect-ratio: 1/1) {
+  .alt { position: static; margin: 8px auto 0; flex-direction: row; justify-content: center; }
+  .alt-read { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 12px; text-align: center; }
+  .gain-lbl { margin-top: 0; }
+  .track { position: fixed; right: 6px; top: 96px; bottom: 16px; width: 9px; }
+  .tick span { display: none; }
+  .q-col { align-items: flex-end; }
+  .game { padding: 10px 14px 14px; }
+  .q-card { padding: 16px 16px 18px; }
+  .question { margin: 8px 0 14px; }
+  .answer-wrap { --fs: clamp(32px, 11vw, 50px); }
+  .result-grid { grid-template-columns: 92px 1fr; gap: 12px; margin-top: 10px; }
+  .ring-box { width: 92px; height: 92px; }
+  .ring-label b { font-size: 8px; }
+  .row dd { font-size: 14px; } .row dt { font-size: 7px; } .row { padding: 5px 0; }
+  .score-row dd { font-size: 16px; }
+  .verdict { padding: 7px 10px; font-size: 9px; }
+  .ascent-line { margin: 10px 0 8px; }
+  .btn-next { padding: 14px; font-size: 14px; }
+  .btn-ok { font-size: 18px; padding: 16px; }
+  .menu { padding: 22px 20px; }
+  .menu-col { width: 100%; justify-content: space-between; min-height: calc(100dvh - 44px); gap: 18px; }
+  .panel { padding: 18px; }
+}
+@media (max-width: 960px) and (min-width: 600px) { .q-col, .progress { max-width: 600px; } }
+@media (max-width: 520px) {
+  .tiles.three { grid-template-columns: 1fr 1fr 1fr; }
+  .tile b { font-size: 11px; }
+  .br-row { grid-template-columns: 18px 1fr 44px 28px; gap: 8px; }
+  .cat-btn { font-size: 9px; padding: 16px 6px; }
+  .big-stats { grid-template-columns: 1fr; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+  .game { padding-top: 6px; } .question { font-size: 17px; margin: 6px 0 10px; } .answer-wrap { --fs: 34px; } .btn-ok { padding: 11px; }
+}
+@media (prefers-reduced-motion: reduce) { .logo span, .seg.now, .btn-next { animation: none; } }
+body.reduced-motion *, body.reduced-motion *::before, body.reduced-motion *::after { animation: none !important; transition-duration: 0.01ms !important; }
+
+@media (max-width: 520px) {
+  .energy { margin-top: 5px; gap: 5px; }
+  .energy .lbl { font-size: 7px; }
+  .energy-bar { min-width: 40px; height: 8px; }
+  .energy-line { font-size: 8px; padding: 6px 8px; margin-top: 8px; }
+}
+
+@media (max-width: 520px) {
+  .hud-round .v { white-space: nowrap; }
+  .energy .lbl { font-size: 0; }
+  .energy .lbl::before { content: '⚡'; font-size: 10px; }
+  .energy-bar { flex: 1 1 56px; }
+  .energy b { min-width: 3.4em; font-size: 8px; }
+}

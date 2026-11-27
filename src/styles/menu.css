@@ -1,0 +1,11 @@
+.menu { min-height: 100dvh; display: flex; padding: 28px clamp(20px, 6vw, 96px); }
+.menu-col { width: min(430px, 100%); display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+.menu-top { display: flex; flex-direction: column; gap: 18px; }
+.logo { margin: 0; font-family: var(--px); font-weight: 400; font-size: clamp(40px, 7.4vw, 84px); letter-spacing: 0.02em; line-height: 1; display: flex; color: #f2f7ff; text-shadow: 4px 4px 0 var(--blue-deep), 0 0 28px rgba(94, 231, 255, 0.55); }
+.logo span { display: inline-block; animation: float 2.6s ease-in-out infinite; animation-delay: calc(var(--i) * 0.14s); }
+.logo span:nth-child(2n) { color: #bfeaff; }
+@keyframes float { 50% { transform: translateY(-6px); } }
+.tagline { margin: 0; font-family: var(--px); font-size: clamp(8px, 0.95vw, 10px); line-height: 1.8; letter-spacing: 0.06em; color: var(--cyan); text-shadow: 0 2px 0 #0a1a50; }
+.menu-bottom { display: flex; flex-direction: column; gap: 14px; }
+.menu-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.menu-row .btn { padding: 13px 6px; font-size: 8px; background: rgba(6, 12, 38, 0.6); }
